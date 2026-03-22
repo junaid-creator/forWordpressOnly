@@ -1,0 +1,32 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+    "version": 3,
+    "settings": {
+        "appearanceTools": false,
+        "color": {
+            "customGradient": true,
+            "gradients": [
+                {
+                    "slug": "tech-gradient",
+                    "gradient": "linear-gradient(135deg, #007bff 0%, #00ff41 100%)",
+                    "name": "Tech Pulse"
+                }
+            ]
+        },
+        "typography": {
+            "fontSizes": [
+                { "size": "6rem", "slug": "xxl", "name": "Extra Extra Large" }
+            ]
+        }
+    },
+    "styles": {
+        "blocks": {
+            "core/heading": {
+                "css": "background: var(--wp--preset--gradient--tech-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(4px 4px 10px rgba(0,0,0,0.3));"
+            },
+            "core/group": {
+                "css": "box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 2px solid #eee;"
+            }
+        }
+    }
+}
